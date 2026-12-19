@@ -4,380 +4,119 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>KTDEVLOMENT | Software & Technology</title>
-<meta name="description" content="KTDEVLOMENT yazılım, bilgisayar teknik servis ve teknoloji çözümleri.">
-
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1510'/%3E%3Ctext x='50' y='65' font-size='43' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2339ff88'%3EKT%3C/text%3E%3C/svg%3E">
-
+<title>ESLEM | Web Tasarım</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #080d0a;
-  color: #fff;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  height: 85px;
-  padding: 0 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: #0c130f;
-  border-bottom: 1px solid #1e3929;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.logo span {
-  color: #39ff88;
-}
-
-nav {
-  display: flex;
-  gap: 25px;
-}
-
-nav a {
-  color: #ccc;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #39ff88;
-}
-
-.hero {
-  min-height: 680px;
-  padding: 100px 9%;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(90deg, #080d0a 5%, rgba(8,13,10,.88) 45%, rgba(8,13,10,.25)),
-    url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=85")
-    center/cover no-repeat;
-}
-
-.hero-content {
-  max-width: 720px;
-}
-
-.tag {
-  color: #39ff88;
-  letter-spacing: 5px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-h1 {
-  font-size: clamp(43px, 7vw, 76px);
-  line-height: 1.1;
-  margin: 25px 0;
-}
-
-h1 span {
-  color: #39ff88;
-}
-
-.hero p {
-  color: #c0c9c3;
-  line-height: 1.9;
-  font-size: 17px;
-  max-width: 580px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 30px;
-  padding: 16px 27px;
-  background: #39ff88;
-  color: #07110a;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: .3s;
-}
-
-.btn:hover {
-  background: white;
-  transform: translateY(-3px);
-}
-
-section {
-  padding: 100px 9%;
-}
-
-.title {
-  text-align: center;
-  margin-bottom: 55px;
-}
-
-.title h2 {
-  font-size: 38px;
-  margin: 18px 0;
-}
-
-.title p {
-  color: #9ca9a0;
-  line-height: 1.8;
-}
-
-.about {
-  background: #0d1510;
-  text-align: center;
-}
-
-.about p {
-  color: #b8c3bb;
-  max-width: 800px;
-  margin: auto;
-  line-height: 2;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.card {
-  background: #101a13;
-  border: 1px solid #254832;
-  border-radius: 12px;
-  overflow: hidden;
-  transition: .3s;
-}
-
-.card:hover {
-  transform: translateY(-8px);
-  border-color: #39ff88;
-  box-shadow: 0 0 25px #39ff881c;
-}
-
-.card img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-}
-
-.card-content {
-  padding: 28px;
-}
-
-.card h3 {
-  color: #39ff88;
-  margin-bottom: 15px;
-}
-
-.card p {
-  color: #aab5ad;
-  line-height: 1.8;
-  font-size: 14px;
-}
-
-.technology {
-  background: #0d1510;
-}
-
-.technology img {
-  width: 100%;
-  max-height: 430px;
-  object-fit: cover;
-  border-radius: 14px;
-  border: 1px solid #254832;
-}
-
-.contact {
-  text-align: center;
-}
-
-.contact p {
-  color: #aab5ad;
-  margin-top: 18px;
-}
-
-footer {
-  background: #0c130f;
-  border-top: 1px solid #254832;
-  padding: 30px;
-  text-align: center;
-  color: #829087;
-}
-
-footer span {
-  color: #39ff88;
-}
-
-@media(max-width: 800px) {
-  header {
-    height: auto;
-    padding: 22px 5%;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .hero {
-    min-height: 570px;
-    padding: 85px 7%;
-    background-position: center;
-  }
-
-  section {
-    padding: 75px 7%;
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  .title h2 {
-    font-size: 30px;
-  }
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#0b0912;color:white}
+header{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;background:#100d19;border-bottom:1px solid #30233e;position:sticky;top:0}
+.logo{font-size:27px;font-weight:bold;color:white}
+.logo span{color:#c69aff}
+nav{display:flex;gap:25px}
+nav a{color:#ddd;text-decoration:none;font-size:14px}
+nav a:hover{color:#c69aff}
+.hero{min-height:620px;padding:130px 10%;background:radial-gradient(circle at 80% 40%,#59327c55,transparent 35%),#0b0912;display:flex;align-items:center}
+.hero-content{max-width:750px}
+.tag{color:#c69aff;letter-spacing:4px;font-size:13px}
+h1{font-size:65px;line-height:1.15;margin:25px 0}
+h1 span{color:#c69aff}
+.hero p{font-size:17px;color:#aaa;line-height:1.8}
+.btn{display:inline-block;margin-top:30px;background:#c69aff;color:#160c20;padding:15px 25px;border-radius:6px;text-decoration:none;font-weight:bold}
+section{padding:100px 10%}
+.title{text-align:center;margin-bottom:50px}
+.title h2{font-size:38px;margin:15px}
+.title p{color:#aaa}
+.about{background:#12101a}
+.about p{max-width:750px;margin:auto;text-align:center;color:#bbb;line-height:2}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#171321;border:1px solid #39274c;padding:35px;border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:#c69aff}
+.card h3{color:#d4b3ff;margin:15px 0}
+.card p{color:#aaa;line-height:1.7}
+.portfolio{background:#12101a}
+.project{padding:50px 20px;background:linear-gradient(135deg,#37224e,#171321);border-radius:12px;text-align:center}
+.project h3{font-size:25px}
+.contact{text-align:center}
+.contact p{color:#aaa;margin:15px}
+footer{padding:30px;text-align:center;background:#100d19;color:#aaa}
+@media(max-width:750px){
+header{padding:0 5%}
+nav{gap:10px}
+nav a{font-size:11px}
+.hero{padding:90px 7%;min-height:550px}
+h1{font-size:43px}
+.cards{grid-template-columns:1fr}
+section{padding:75px 7%}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">KT<span>DEVLOMENT.</span></div>
-
-  <nav>
-    <a href="#home">Ana Sayfa</a>
-    <a href="#about">Hakkımızda</a>
-    <a href="#services">Hizmetler</a>
-    <a href="#technology">Teknoloji</a>
-    <a href="#contact">İletişim</a>
-  </nav>
+<div class="logo">ESLEM<span>.</span></div>
+<nav>
+<a href="#home">Ana Sayfa</a>
+<a href="#about">Hakkımda</a>
+<a href="#services">Hizmetler</a>
+<a href="#portfolio">Projeler</a>
+<a href="#contact">İletişim</a>
+</nav>
 </header>
 
 <main>
-
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">SOFTWARE • TECHNOLOGY • IT</div>
-
-    <h1>
-      Geleceği<br>
-      <span>Teknolojiyle</span><br>
-      Şekillendiriyoruz.
-    </h1>
-
-    <p>
-      KTDEVLOMENT ile yazılım çözümleri, bilgisayar teknik servis
-      ve teknoloji hizmetlerinde profesyonel çözümler.
-    </p>
-
-    <a href="#services" class="btn">Hizmetlerimizi Keşfet ↗</a>
-  </div>
+<div class="hero-content">
+<div class="tag">YARATICI WEB TASARIM</div>
+<h1>Merhaba,<br>Ben <span>Eslem.</span></h1>
+<p>Modern, estetik ve profesyonel web tasarımları oluşturuyorum. Hayalindeki dijital dünyayı birlikte tasarlayalım.</p>
+<a class="btn" href="#portfolio">Projelerimi Keşfet ↗</a>
+</div>
 </section>
 
 <section class="about" id="about">
-  <div class="title">
-    <div class="tag">KTDEVLOMENT</div>
-    <h2>Teknolojide Güvenilir Çözüm Ortağınız</h2>
-  </div>
-
-  <p>
-    Teknoloji dünyasında ihtiyaçlarınıza yönelik yazılım,
-    bilgisayar bakım ve teknik servis çözümleri sunuyoruz.
-    Amacımız kaliteli hizmeti modern teknolojiyle buluşturmak.
-  </p>
+<div class="title">
+<div class="tag">HAKKIMDA</div>
+<h2>Ben Kimim?</h2>
+</div>
+<p>Ben Eslem. Web tasarım alanında kendimi geliştiriyor, HTML ve CSS ile yaratıcı web siteleri oluşturuyorum. Her projede yeni şeyler öğreniyor ve tasarım becerilerimi geliştiriyorum.</p>
 </section>
 
 <section id="services">
-  <div class="title">
-    <div class="tag">HİZMETLERİMİZ</div>
-    <h2>Size Nasıl Yardımcı Olabiliriz?</h2>
-    <p>İhtiyacınıza uygun teknoloji çözümleri.</p>
-  </div>
-
-  <div class="cards">
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Bilgisayar başında yazılım geliştiren kişi">
-      <div class="card-content">
-        <h3>Yazılım & Program Kurulumu</h3>
-        <p>
-          İhtiyacınıza uygun yazılım kurulumu,
-          program desteği ve teknik çözümler.
-        </p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&q=85" alt="Bilgisayar donanım ve teknik servis">
-      <div class="card-content">
-        <h3>PC Tamiri & Teknik Servis</h3>
-        <p>
-          Bilgisayar bakım, donanım kontrolü,
-          arıza tespiti ve onarım hizmetleri.
-        </p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85" alt="Dizüstü bilgisayar">
-      <div class="card-content">
-        <h3>Bilgisayar & Teknoloji Satışı</h3>
-        <p>
-          Bilgisayarlar ve teknoloji ürünleri
-          için satış ve ürün desteği.
-        </p>
-      </div>
-    </div>
-
-  </div>
+<div class="title">
+<div class="tag">HİZMETLER</div>
+<h2>Neler Tasarlıyorum?</h2>
+<p>Dijital dünyada yaratıcı fikirler.</p>
+</div>
+<div class="cards">
+<div class="card"><h3>✦ Web Tasarım</h3><p>Modern ve estetik web sitesi tasarımları.</p></div>
+<div class="card"><h3>▣ Mobil Uyum</h3><p>Telefon ve bilgisayarlara uyumlu sayfalar.</p></div>
+<div class="card"><h3>⌘ HTML & CSS</h3><p>Özgün sayfa yapıları ve görsel tasarımlar.</p></div>
+</div>
 </section>
 
-<section class="technology" id="technology">
-  <div class="title">
-    <div class="tag">MODERN TECHNOLOGY</div>
-    <h2>Teknolojinin Gücünü Keşfedin</h2>
-    <p>Profesyonel çalışma, modern çözümler ve güçlü teknoloji.</p>
-  </div>
-
-  <img
-    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=85"
-    alt="Modern teknoloji ofisinde çalışan yazılım ekibi">
+<section class="portfolio" id="portfolio">
+<div class="title">
+<div class="tag">PORTFOLYO</div>
+<h2>Çalışmalarım</h2>
+<p>Geliştirdiğim tasarım örnekleri.</p>
+</div>
+<div class="cards">
+<div class="project"><h3>MALİ NOVA</h3><p>Kurumsal web sitesi konsepti</p></div>
+<div class="project"><h3>CREATIVE STUDIO</h3><p>Yaratıcı ajans konsepti</p></div>
+<div class="project"><h3>MODERN SHOP</h3><p>Mağaza web sitesi konsepti</p></div>
+</div>
 </section>
-
 
 <section class="contact" id="contact">
-  <div class="tag">İLETİŞİM</div>
-  <h2>Projenizi Birlikte Gerçekleştirelim.</h2>
-  <p>Hizmetlerimiz hakkında bilgi almak için bize ulaşın.</p>
-
-  <a class="btn" href="https://wa.me/905335661284" target="_blank">
-    WhatsApp'tan Bize Ulaş ↗
-  </a>
+<h2>Birlikte Tasarlayalım!</h2>
+<p>Benimle iletişime geçmek için e-posta gönderebilirsin.</p>
+<a href="https://wa.me/0 530 170 53 13" target="_blank">
+  WhatsApp'tan Bana Ulaş
+</a>
 </section>
-
 </main>
 
 <footer>
-  © 2026 <span>KTDEVLOMENT</span> | Tüm hakları saklıdır.
+© 2026 ESLEM WEB TASARIM | Tüm hakları saklıdır.
 </footer>
 
 </body>
